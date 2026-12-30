@@ -1,148 +1,38 @@
-<div align="center">
-  <h1>🧠 Steve — FocusMate</h1>
-  <h3>Intelligent Study Companion</h3>
-  <br/>
-  <p>
-    <a href="https://github.com/sudarshandev-llm/steve-focusmate/issues">
-      <img src="https://img.shields.io/badge/🐛-Report%20Bug-d73a4a?style=for-the-badge"/>
-    </a>
-    <a href="#installation">
-      <img src="https://img.shields.io/badge/📦-Installation-28a745?style=for-the-badge"/>
-    </a>
-  </p>
-  <p>
-    <img src="https://img.shields.io/github/last-commit/sudarshandev-llm/steve-focusmate?style=flat-square&color=6C63FF"/>
-    <img src="https://img.shields.io/github/repo-size/sudarshandev-llm/steve-focusmate?style=flat-square&color=6C63FF"/>
-    <img src="https://img.shields.io/github/languages/top/sudarshandev-llm/steve-focusmate?style=flat-square&color=6C63FF"/>
-    <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/Express-4.21-000000?style=flat-square&logo=express"/>
-  </p>
-</div>
+# Steve — FocusMate (Docs Only)
+
+Documentation and concept specification for a planned distraction-free Pomodoro study timer and companion; source code is not yet published in this repository.
+
+**Live Demo:** _None (this repository currently contains Markdown documentation only)._
+
+> **Screenshot:** _Not available yet._
 
 ---
 
-## 📋 Overview
+## Features (Planned / Documented Only)
 
-**Steve** is an all-in-one productivity and study companion app by **Alumni AI**. It combines a Pomodoro focus timer, note-taking system, calendar, goal tracker, reminders, and calculator into a single, elegant single-page application.
+- Pomodoro focus timer concept, notes, and study session tracking specifications.
+- *Status:* No application source code (`index.html`, JS, or backend) is currently committed in this repository.
 
-**Perfect for:** Students, remote workers, and anyone looking to boost productivity.
+## Tech Stack
 
-### 🎯 Features
+- Markdown documentation only
 
-| Feature | Description |
-|---------|-------------|
-| ⏱️ **Focus Timer** | Pomodoro support (25/45/60/90 min + custom), circular progress ring |
-| 📝 **Notes System** | Categories (Study, Ideas, Todo, Personal, Class), search, color coding, CRUD |
-| 📅 **Calendar** | Event management with daily view, multiple event types |
-| 🎯 **Goals Tracker** | Set goals with progress bars and milestones |
-| ⏰ **Quick Reminders** | Date/time picker with notifications |
-| 🧮 **Calculator** | Full-featured calculator interface |
-| 👤 **Profile** | Student info and activity statistics |
-| 🔐 **Authentication** | Local login/signup system |
-| 🎮 **Minecraft-style UI** | Unique notification system & animations |
-| 🫧 **Bubble particles** | Animated background effects |
+## System Architecture
 
----
+Documentation-only repository (`README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `LICENSE`).
 
-## 🚀 Quick Start
+## Getting Started
 
-### Prerequisites
+No runtime setup yet — review `README.md` for concept notes.
 
-- Node.js 18+
+## What I Learned
 
-### Installation
+_To be added by Sudarshan Hadmode._
 
-```bash
-# Clone the repository
-git clone https://github.com/sudarshandev-llm/steve-focusmate.git
-cd steve-focusmate
+## Credits
 
-# Server setup
-cd steve
-npm install
-npm start
-```
+Created by Sudarshan Hadmode.
 
-Open `http://localhost:3000` in your browser.
+## License
 
-### Deploy on Render
-
-This project includes `render.yaml` for one-click deployment.
-
----
-
-## 🏗️ Architecture
-
-```
-┌──────────────────────────────────────┐
-│         Express Server               │
-│   server.js (static file serve)     │
-└──────────┬───────────────────────────┘
-           │ serves
-┌──────────▼───────────────────────────┐
-│     steve/index.html (SPA)           │
-│                                      │
-│  ┌──────┐ ┌──────┐ ┌──────┐        │
-│  │About │ │Timer │ │Notes │  ...     │
-│  └──────┘ └──────┘ └──────┘        │
-│                                      │
-│  Section Navigation: 9 screens       │
-│  ┌────┐ ┌─────┐ ┌──────┐ ┌──────┐  │
-│  │Home│ │Timer│ │Notes │ │Cal.  │  │
-│  └────┘ └─────┘ └──────┘ └──────┘  │
-│  ┌────┐ ┌─────┐ ┌──────┐ ┌──────┐  │
-│  │Calc│ │Goals│ │Remind│ │Profile│  │
-│  └────┘ └─────┘ └──────┘ └──────┘  │
-│                                      │
-│  Data: localStorage persistence     │
-└──────────────────────────────────────┘
-```
-
----
-
-## 🖼️ Screenshots
-
-| Home/Dashboard | Focus Timer |
-|----------------|-------------|
-| *Coming soon* | *Coming soon* |
-
-| Notes | Calendar |
-|-------|----------|
-| *Coming soon* | *Coming soon* |
-
----
-
-## 🔧 Tech Stack
-
-| Technology | Purpose |
-|------------|---------|
-| **HTML5/CSS3** | Structure & styling |
-| **Vanilla JS** | Application logic |
-| **Express.js** | Static file server |
-| **localStorage** | Data persistence |
-| **Canvas API** | Bubble particle effects |
-
----
-
-## 🗺️ Roadmap
-
-- [ ] **Backend database** — Replace localStorage with MongoDB/PostgreSQL
-- [ ] **Real auth** — JWT-based authentication
-- [ ] **Sync across devices** — Cloud sync
-- [ ] **PWA support** — Install as app on mobile
-- [ ] **Study groups** — Collaborate with peers
-- [ ] **Analytics** — Focus time trends and reports
-
----
-
-## 📄 License
-
-Distributed under the **MIT License**.
-
----
-
-<div align="center">
-  <sub>Built with ❤️ by <strong>Alumni AI</strong></sub>
-  <br/>
-  <sub>📧 sudarshan.deve@gmail.com</sub>
-</div>
+Licensed under the [MIT License](LICENSE).
