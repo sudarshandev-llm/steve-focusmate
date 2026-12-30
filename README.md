@@ -25,10 +25,6 @@ Documentation-only repository (`README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.
 
 No runtime setup yet — review `README.md` for concept notes.
 
-## What I Learned
-
-_To be added by Sudarshan Hadmode._
-
 ## Credits
 
 Created by Sudarshan Hadmode.
